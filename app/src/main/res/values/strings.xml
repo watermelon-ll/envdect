@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">异常检测工具</string>
+    <string name="detection_in_progress">检测进行中...</string>
+    <string name="detection_complete">检测完成</string>
+    <string name="refresh_detection">刷新检测</string>
+    <string name="permission_required">需要权限</string>
+    <string name="grant_permissions">请授予必要权限以进行完整检测</string>
+</resources>
